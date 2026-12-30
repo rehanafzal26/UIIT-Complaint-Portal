@@ -1,0 +1,129 @@
+<resources>
+    <string name="app_name">UIIT Complaint Portal</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="reset_password">Reset Password</string>
+    <string name="profile">Profile</string>
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Login to continue</string>
+    <string name="no_account">Don\'t have an account? Register</string>
+    <string name="error_email">Enter a valid email</string>
+    <string name="error_password">Password must be at least 6 characters</string>
+    <string name="login_success">Login successful</string>
+    <string name="register_title">Create Account</string>
+    <string name="full_name">Full Name</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="agree_terms">I agree to the Terms and Conditions</string>
+    <string name="have_account">Already have an account? Login</string>
+    <string name="error_name">Enter your name</string>
+    <string name="error_confirm">Passwords do not match</string>
+    <string name="error_terms">Please accept the terms</string>
+    <string name="register_success">Registration successful</string>
+    <string-array name="gender_options">
+        <item>Select gender</item>
+        <item>Male</item>
+        <item>Female</item>
+        <item>Other</item>
+    </string-array>
+    <string name="forgot_title">Forgot Password</string>
+    <string name="forgot_subtitle">Enter your email to continue</string>
+    <string name="send_reset">Continue</string>
+    <string name="reset_title">Set New Password</string>
+    <string name="new_password">New Password</string>
+    <string name="reset_success">Password changed successfully</string>
+    <string name="back_to_login">Back to Login</string>
+    <string name="landing_title">Home</string>
+    <string name="module_courses">Courses</string>
+    <string name="module_schedule">Schedule</string>
+    <string name="module_notes">Notes</string>
+    <string name="module_settings">Settings</string>
+    <string name="landing_hello">Hello, %1$s</string>
+    <string name="landing_subtitle">What would you like to do today?</string>
+    <string name="module_submit">Submit Complaint</string>
+    <string name="module_my">My Complaints</string>
+    <string name="module_track">Track Status</string>
+    <string name="module_notifications">Notifications</string>
+    <string name="module_help">Help</string>
+    <string name="module_soon">%1$s will be added soon</string>
+    <string name="profile_title">My Profile</string>
+    <string name="label_name">Name</string>
+    <string name="logout">Logout</string>
+    <string name="logout_done">You have been logged out</string>
+
+    <!-- Navigation Strings -->
+    <string name="nav_home">Home</string>
+    <string name="nav_complaints">Complaints</string>
+    <string name="nav_submit">Submit</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Action & Menu Strings -->
+    <string name="action_search">Search</string>
+    <string name="action_filter">Filter</string>
+    <string name="action_export">Export to File</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_edit">Edit Complaint</string>
+    <string name="action_mark_resolved">Mark as Resolved</string>
+    <string name="action_mark_in_progress">Mark as In Progress</string>
+    <string name="action_delete">Delete Complaint</string>
+    <string name="action_save">Save Changes</string>
+
+    <!-- Complaint Form & Spinner Arrays -->
+    <string name="title_submit_complaint">Submit New Complaint</string>
+    <string name="title_edit_complaint">Edit Complaint</string>
+    <string name="hint_complaint_title">Complaint Title</string>
+    <string name="hint_complaint_desc">Detailed Description</string>
+    <string name="label_category">Category</string>
+    <string name="label_priority">Priority</string>
+    <string name="btn_submit">Submit Ticket</string>
+
+    <string-array name="category_options">
+        <item>Select Category</item>
+        <item>Academic</item>
+        <item>IT &amp; Lab</item>
+        <item>Facilities</item>
+        <item>Administrative</item>
+        <item>Library</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="priority_options">
+        <item>Low</item>
+        <item>Medium</item>
+        <item>High</item>
+    </string-array>
+
+    <string-array name="filter_status_options">
+        <item>All Statuses</item>
+        <item>Pending</item>
+        <item>In Progress</item>
+        <item>Resolved</item>
+    </string-array>
+
+    <!-- Dashboard & Stats Strings -->
+    <string name="stat_total">Total Complaints</string>
+    <string name="stat_pending">Pending</string>
+    <string name="stat_resolved">Resolved</string>
+    <string name="recent_complaints">Recent Complaints</string>
+    <string name="view_all">View All</string>
+    <string name="no_complaints_found">No complaints found</string>
+
+    <!-- File & DB Operations -->
+    <string name="export_success">Complaints exported to JSON file successfully</string>
+    <string name="export_failed">Failed to export complaints</string>
+    <string name="import_success">Complaints imported from file</string>
+    <string name="clear_db">Clear My Complaints</string>
+    <string name="clear_db_confirm">Are you sure you want to clear all your complaints from the database?</string>
+
+    <!-- Role & Authentication Strings -->
+    <string name="role_student">Student</string>
+    <string name="role_admin">Admin</string>
+    <string name="label_select_role">Login As</string>
+    <string name="error_not_registered">User not registered. Please register first.</string>
+    <string name="error_invalid_credentials">Invalid email, password, or role selected.</string>
+    <string name="error_email_registered">Email already registered! Please login.</string>
+    <string name="role_badge_student">Role: Student</string>
+    <string name="role_badge_admin">Role: System Admin</string>
+</resources>

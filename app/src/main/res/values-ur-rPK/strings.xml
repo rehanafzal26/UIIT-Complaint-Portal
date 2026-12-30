@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="login">لاگ ان</string>
+    <string name="register">رجسٹر کریں</string>
+    <string name="email">ای میل</string>
+    <string name="password">پاس ورڈ</string>
+    <string name="profile">پروفائل</string>
+    <string name="logout">لاگ آؤٹ</string>
+    <string name="module_submit">شکایت درج کریں</string>
+    <string name="module_my">میری شکایات</string>
+    <string name="module_track">حالت دیکھیں</string>
+    <string name="module_notifications">اطلاعات</string>
+    <string name="module_help">مدد</string>
+    <string name="profile_title">میرا پروفائل</string>
+    <string name="label_name">نام</string>
+
+    <!-- Navigation Strings -->
+    <string name="nav_home">ہوم</string>
+    <string name="nav_complaints">شکایات</string>
+    <string name="nav_submit">درج کریں</string>
+    <string name="nav_profile">پروفائل</string>
+
+    <!-- Action & Menu Strings -->
+    <string name="action_search">تلاش کریں</string>
+    <string name="action_filter">فلٹر</string>
+    <string name="action_export">فائل میں ایکسپورٹ کریں</string>
+    <string name="action_refresh">تازہ کریں</string>
+    <string name="action_edit">شکایت میں ترمیم کریں</string>
+    <string name="action_mark_resolved">حل شدہ نشان زد کریں</string>
+    <string name="action_mark_in_progress">زیر عمل نشان زد کریں</string>
+    <string name="action_delete">شکایت حذف کریں</string>
+    <string name="action_save">تبدیلیاں محفوظ کریں</string>
+
+    <!-- Complaint Form & Spinner Arrays -->
+    <string name="title_submit_complaint">نئی شکایت درج کریں</string>
+    <string name="title_edit_complaint">شکایت میں ترمیم</string>
+    <string name="hint_complaint_title">شکایت کا عنوان</string>
+    <string name="hint_complaint_desc">تفصیلی وضاحت</string>
+    <string name="label_category">زمرہ</string>
+    <string name="label_priority">ترجیح</string>
+    <string name="btn_submit">شکایت جمع کروائیں</string>
+
+    <!-- Dashboard & Stats Strings -->
+    <string name="stat_total">کل شکایات</string>
+    <string name="stat_pending">زیر التوا</string>
+    <string name="stat_resolved">حل شدہ</string>
+    <string name="recent_complaints">حالیہ شکایات</string>
+    <string name="view_all">سب دیکھیں</string>
+    <string name="no_complaints_found">کوئی شکایت نہیں ملی</string>
+
+    <!-- File & DB Operations -->
+    <string name="export_success">شکایات کا ایکسپورٹ کامیاب رہا</string>
+    <string name="export_failed">ایکسپورٹ ناکام رہا</string>
+    <string name="import_success">فائل سے امپورٹ کامیاب رہا</string>
+    <string name="clear_db">شکایات کی ڈیٹا بیس صاف کریں</string>
+    <string name="clear_db_confirm">کیا آپ واقعی تمام شکایات حذف کرنا چاہتے ہیں؟</string>
+
+    <!-- Role & Authentication Strings -->
+    <string name="role_student">طالب علم</string>
+    <string name="role_admin">ایڈمن</string>
+    <string name="label_select_role">لاگ ان بطرف</string>
+    <string name="error_not_registered">صارف رجسٹرڈ نہیں ہے۔ پہلے رجسٹر ہوں۔</string>
+    <string name="error_invalid_credentials">ای میل، پاس ورڈ یا عُہدہ غلط ہے۔</string>
+    <string name="error_email_registered">ای میل پہلے سے رجسٹرڈ ہے! لاگ ان کریں۔</string>
+    <string name="role_badge_student">عُہدہ: طالب علم</string>
+    <string name="role_badge_admin">عُہدہ: سسٹم ایڈمن</string>
+</resources>

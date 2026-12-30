@@ -15,10 +15,12 @@ import androidx.appcompat.app.AlertDialog;
 import androidx.fragment.app.Fragment;
 
 import com.example.appdevelopment.LoginActivity;
+import com.example.appdevelopment.PortalWebViewActivity;
 import com.example.appdevelopment.R;
 import com.example.appdevelopment.UsersActivity;
 import com.example.appdevelopment.db.DatabaseHelper;
 import com.example.appdevelopment.model.Complaint;
+import com.example.appdevelopment.utils.AppPreferences;
 import com.example.appdevelopment.utils.FileManager;
 
 import java.util.List;
@@ -34,7 +36,7 @@ public class ProfileFragment extends Fragment {
     private String userName;
 
     private TextView tvProfileName, tvProfileEmail, tvProfileRole, tvDbStats;
-    private Button btnViewUsers;
+    private Button btnViewUsers, btnOpenMiniBrowser;
     private DatabaseHelper dbHelper;
 
     public static ProfileFragment newInstance(String email, String role, String name) {
@@ -84,6 +86,7 @@ public class ProfileFragment extends Fragment {
         tvProfileRole = view.findViewById(R.id.tvProfileRole);
         tvDbStats = view.findViewById(R.id.tvDbStats);
         btnViewUsers = view.findViewById(R.id.btnViewUsers);
+        btnOpenMiniBrowser = view.findViewById(R.id.btnOpenMiniBrowser);
 
         String name = userName;
         if (name == null || name.isEmpty()) {
@@ -107,6 +110,11 @@ public class ProfileFragment extends Fragment {
             tvProfileRole.setText(R.string.role_badge_student);
             btnViewUsers.setVisibility(View.GONE);
         }
+
+        btnOpenMiniBrowser.setOnClickListener(v -> {
+            Intent intent = new Intent(requireContext(), PortalWebViewActivity.class);
+            startActivity(intent);
+        });
 
         updateStats();
 
@@ -153,6 +161,7 @@ public class ProfileFragment extends Fragment {
         });
 
         view.findViewById(R.id.btnLogout).setOnClickListener(v -> {
+            AppPreferences.getInstance(requireContext()).clearSession();
             Toast.makeText(requireContext(), R.string.logout_done, Toast.LENGTH_SHORT).show();
             Intent intent = new Intent(requireContext(), LoginActivity.class);
             intent.setFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
